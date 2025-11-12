@@ -38,7 +38,7 @@ def is_terminated(env: ManagerBasedRLEnv) -> torch.Tensor:
     return env.termination_manager.terminated.float()
 
 
-class is_terminated_term(ManagerTermBase):
+class  is_terminated_term(ManagerTermBase):
     """Penalize termination for specific terms that don't correspond to episodic timeouts.
 
     The parameters are as follows:
